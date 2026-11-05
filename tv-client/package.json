@@ -1,0 +1,22 @@
+{
+  "name": "nexo-tv-client",
+  "version": "1.0.0",
+  "private": true,
+  "description": "NEXO commercial webOS/Tizen TV client; physical qualification pending",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.cjs",
+    "check": "node tools/check.cjs",
+    "build": "node tools/build.cjs",
+    "serve": "node tools/serve.cjs",
+    "test:browser": "node --test test/*.e2e.cjs"
+  },
+  "devDependencies": {
+    "@webos-tools/cli": "3.2.6",
+    "acorn": "8.15.0",
+    "hls.js": "1.7.4",
+    "playwright": "1.56.1"
+  }
+}

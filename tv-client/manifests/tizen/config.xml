@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<widget xmlns="http://www.w3.org/ns/widgets" xmlns:tizen="http://tizen.org/ns/widgets" id="https://nexo.local/tv" version="1.0.0" viewmodes="maximized">
+  <tizen:application id="NexoPlayTv.NEXO" package="NexoPlayTv" required_version="2.3"/>
+  <content src="index.html"/>
+  <feature name="http://tizen.org/feature/screen.size.all"/>
+  <icon src="assets/icon117.png"/>
+  <name>NEXO</name>
+  <author>NEXO</author>
+  <description>Reproductor de TV, películas y series con modo demo.</description>
+  <access origin="*" subdomains="true"/>
+  <tizen:profile name="tv-samsung"/>
+  <tizen:privilege name="http://tizen.org/privilege/internet"/>
+  <tizen:privilege name="http://tizen.org/privilege/tv.inputdevice"/>
+  <tizen:setting screen-orientation="landscape" context-menu="disable" background-support="disable" encryption="disable" install-location="auto" hwkey-event="enable"/>
+  <tizen:metadata key="http://samsung.com/tv/metadata/use.network" value="true"/>
+  <tizen:content-security-policy>default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; connect-src http: https:; img-src 'self' data: http: https: blob:; media-src 'self' http: https: blob:; object-src 'self'; base-uri 'none'; form-action 'none'</tizen:content-security-policy>
+</widget>

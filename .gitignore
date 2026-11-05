@@ -1,0 +1,112 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+/coverage/
+.tool_home/
+.flutter_runtime/
+.flutter_runtime_writable/
+.gradle_home/
+.gradle_runtime/
+.java_runtime/
+.android_sdk_runtime/
+/stress_reports/
+
+# Local device data and generated QA dependency cache must never be committed.
+/.tmp/private_device_backups/
+/.tmp/private_windows_backup/
+/.tmp/gradle_qa_home/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# Entornos locales y dependencias
+**/build/
+**/node_modules/
+**/__pycache__/
+**/.gradle/
+**/.kotlin/
+**/.cxx/
+**/.tools/
+**/local.properties
+/.codex
+/.codex-samsung-ui-build/
+/.logs/
+/.tmp/
+/tmp/
+/.wix/
+*.iml
+
+# Credenciales y firmas locales
+.env
+.env.*
+!.env.example
+**/key.properties
+**/profiles.xml
+**/author-signature.xml
+**/signature1.xml
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.p8
+*.mobileprovision
+
+# Paquetes, exportaciones y resultados de QA
+*.apk
+*.aab
+*.wgt
+*.ipk
+*.msi
+*.har
+*.heapsnapshot
+/analysis_*/
+/backups/
+/BUILDS_FINALES/
+/exports/
+/output/
+/stress_reports/
+/tooling/artifacts/
+/docs/tv/artifacts/
+/tv-client/artifacts/
+/tv-client/dist/
+/tv-client/packages/

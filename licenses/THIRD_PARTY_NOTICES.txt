@@ -1,0 +1,25 @@
+NEXO third-party notices
+
+NEXOVIDEO includes software from these open-source projects:
+
+1. ijkplayer
+   Source: https://github.com/bilibili/ijkplayer
+   Upstream version: k0.8.8
+   License: GNU Lesser General Public License version 2.1
+
+2. FFmpeg
+   Source: https://ffmpeg.org/
+   Version used by the ijkplayer k0.8.8 Android build
+   License in this build: GNU Lesser General Public License version 2.1
+
+3. OpenSSL
+   Source: https://www.openssl.org/
+   Version: 3.5.7 LTS
+   License: Apache License 2.0
+
+The Android native libraries were rebuilt from source with Android NDK r28c.
+The build enables 16 KB ELF page alignment and includes compatibility fixes
+required by current Android toolchains. No GPL-only codec options are enabled.
+
+The corresponding license texts are included with this application as
+COPYING.LGPLv2.1 and OPENSSL_LICENSE.txt.

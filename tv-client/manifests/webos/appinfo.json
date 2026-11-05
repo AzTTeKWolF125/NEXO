@@ -1,0 +1,17 @@
+{
+  "id": "com.nexo.player.tv",
+  "version": "1.0.0",
+  "vendor": "NEXO",
+  "type": "web",
+  "main": "index.html",
+  "title": "NEXO",
+  "icon": "assets/icon80.png",
+  "largeIcon": "assets/icon130.png",
+  "appDescription": "Reproductor de TV, películas y series con modo demo.",
+  "resolution": "1920x1080",
+  "bgColor": "#050a21",
+  "iconColor": "#050a21",
+  "requiredACG": ["systemconfig.query"],
+  "disableBackHistoryAPI": true,
+  "transparent": true
+}

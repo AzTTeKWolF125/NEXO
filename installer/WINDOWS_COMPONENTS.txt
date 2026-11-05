@@ -1,0 +1,34 @@
+NEXO - Windows distribution components
+
+Flutter and Dart package notices are included in data/flutter_assets/NOTICES.Z
+and exposed by Flutter's license registry. Additional license texts are in
+the installed licenses directory. Native libraries remain replaceable DLLs.
+
+Windows playback uses media_kit / media_kit_libs_windows_video 1.0.11.
+Package source: https://github.com/media-kit/media-kit
+The package MIT license is included as MEDIA_KIT_WINDOWS_LICENSE.txt.
+
+The package's CMake file selects this libmpv build:
+mpv-dev-x86_64-20230924-git-652a1dd.7z
+https://github.com/media-kit/libmpv-win32-video-build/releases/tag/2023-09-24
+Archive MD5 from the upstream package: a832ef24b3a6ff97cd2560b5b9d04cd8
+Build recipes/source references:
+https://github.com/media-kit/libmpv-win32-video-build
+https://github.com/mpv-player/mpv/tree/652a1dd
+https://github.com/FFmpeg/FFmpeg
+GNU LGPL text is included in COPYING.LGPLv2.1.
+The bundled libmpv-2.dll identifies its FFmpeg component as n6.0, LGPL version
+3 or later, configured with --disable-gpl --disable-nonfree --enable-version3.
+COPYING.LGPLv3 and COPYING.GPLv3 are included for that component.
+
+ANGLE graphics binaries come from the archive selected by that same package:
+https://github.com/alexmercerind/flutter-windows-ANGLE-OpenGL-ES/releases/tag/v1.0.1
+Archive MD5 from the upstream package: e866f13e8d552348058afaafe869b1ed
+ANGLE source: https://github.com/google/angle
+
+Microsoft Visual C++ runtime DLLs are deployed beside the application from
+the installed Visual Studio x64 Redist directory. The packaging validation
+records the exact source, file versions and SHA-256 hashes. No system runtime
+installer is run, and no system-directory runtime files are modified.
+
+The installer preserves the application's existing user-data directories.

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0A0D14">
+  <meta name="color-scheme" content="dark">
+  <title>NEXO</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <object id="av-player" type="application/avplayer" aria-hidden="true"></object>
+  <video id="video-player" preload="none" playsinline></video>
+  <div id="stage">
+    <div id="app"></div>
+    <div id="modal" role="dialog" aria-modal="true" aria-label="Opciones" style="display:none"></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+  </div>
+  <!-- PLATFORM_SCRIPTS: replaced by the platform build, never loaded from a CDN. -->
+  <script src="src/runtime.js"></script>
+  <script src="src/services.js"></script>
+  <script src="src/player.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>

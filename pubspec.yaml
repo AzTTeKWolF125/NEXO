@@ -1,0 +1,83 @@
+name: nexo_player
+description: "NEXO - multimedia para TV, movil y Windows"
+publish_to: 'none'
+
+version: 2.1.0+35
+
+environment:
+  sdk: ^3.5.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.2
+  crypto: ^3.0.7
+  shared_preferences: ^2.3.2
+  path_provider: ^2.1.5
+  flutter_cache_manager: ^3.4.1
+  provider: ^6.1.2
+  device_info_plus: ^10.1.2
+  cached_network_image: ^3.4.1
+  shimmer: ^3.0.0
+  wakelock_plus: ^1.2.10
+  media_kit: ^1.1.11
+  media_kit_video: ^1.2.5
+  media_kit_libs_linux: ^1.2.1
+  media_kit_libs_windows_video: ^1.0.11
+  web: ^1.1.1
+  flutter_riverpod: ^2.6.1
+  go_router: ^17.2.3
+  dio: ^5.9.2
+  freezed_annotation: ^2.4.4
+  json_annotation: ^4.9.0
+  isar: ^3.1.0+1
+  path: ^1.9.1
+  intl: ^0.20.2
+  xml: ^6.6.1
+  url_launcher: ^6.3.2
+  google_fonts: ^8.1.0
+  flutter_secure_storage: ^10.3.1
+  flutter_svg: ^2.3.0
+  package_info_plus: ^9.0.1
+  file_picker: ^11.0.2
+
+dev_dependencies:
+  file: ^7.0.1
+  flutter_test:
+    sdk: flutter
+  integration_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+  build_runner: ^2.4.13
+  freezed: ^2.4.1
+  isar_generator: ^3.1.0+1
+  json_serializable: ^6.7.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - nexoLogoApp.png
+    - licenses/THIRD_PARTY_NOTICES.txt
+    - licenses/COPYING.LGPLv2.1
+    - licenses/OPENSSL_LICENSE.txt
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "nexoLogoApp.png"
+  adaptive_icon_foreground: "nexoLogoApp.png"
+  adaptive_icon_background: "#010821"
+  remove_alpha_ios: true
+  web:
+    generate: true
+    image_path: "nexoLogoApp.png"
+    background_color: "#010821"
+    theme_color: "#010821"
+  windows:
+    generate: true
+    image_path: "nexoLogoApp.png"
+    icon_size: 256
+  macos:
+    generate: true
+    image_path: "nexoLogoApp.png"
